@@ -30,3 +30,4 @@ y en el diario el numero de sucursal y terminal
 ![Captura de pantalla 2023-10-13 a la(s) 12 56 00 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/32f43a69-3f21-4309-ac6e-a7727b6e2dc6)
 
 
+![Captura de pantalla 2023-10-13 a la(s) 12 58 33 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/f7b458d8-ac35-4522-b808-4a7bb2882286)
