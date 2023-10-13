@@ -24,6 +24,10 @@ podemos ver como se nos habilitaron mas campos en la ficha de contactos
 
 ![Captura de pantalla 2023-10-13 a la(s) 10 32 59 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/bbff829b-e80e-4c87-a8e3-4b3ce6556655)
 
+podemos ver como se nos habilitaron mas campos en la ficha de productos
+
+![Captura de pantalla 2023-10-13 a la(s) 10 37 32 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/01c64d7f-d963-4d50-be2d-bc2f6ab6b6ef)
+
 
 
 > este modulo instalar todo lo necesario para FE 
