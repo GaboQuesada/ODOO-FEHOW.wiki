@@ -53,5 +53,11 @@ podemos ver como se nos habilitaron mas campos en la ficha de productos
 
 ![Captura de pantalla 2023-10-13 a la(s) 10 31 15 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/ed65e797-bcca-43fc-8184-9bddf522bca2)
 
+### PLAZOS DE PAGO
+
+Aqui debemos configurarlo para que funcione con hacienda
+
+![Captura de pantalla 2023-10-13 a la(s) 11 00 46 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/98f6e455-2e52-4aad-930f-554b02b38ff4)
+
 
 
