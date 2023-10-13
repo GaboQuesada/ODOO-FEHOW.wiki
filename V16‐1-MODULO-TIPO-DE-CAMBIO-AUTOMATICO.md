@@ -43,5 +43,17 @@ CON EL MODO DESARROLLADOR ACTIVADO
 
 VAMOS A AJUSTES Y EN EL MENU TECNICO BUSCAMOS 
 
+![Captura de pantalla 2023-10-13 a la(s) 9 37 12 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/3821d370-6799-4f7b-aa04-4525b2af8a39)
+
+
+
+Buscamos la correspondiente 
+
+![Captura de pantalla 2023-10-13 a la(s) 9 38 12 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/facf1b25-c647-40e6-8588-b8f18916c6da)
+
+la abrimos 
+
+![Captura de pantalla 2023-10-13 a la(s) 9 38 51 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/4258732e-8115-4bc4-a53a-a4db42e64f04)
+
 
 
