@@ -2,3 +2,13 @@
 
 
 * cada sucursal debe ser una compañía en odoo
+
+
+En ajustes COMPAÑIAS
+
+![Captura de pantalla 2023-10-13 a la(s) 12 49 03 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/fd50ae24-bb68-4dc6-8d44-a0ad15219c68)
+ 
+en la tab factura electronica 
+
+
+![Captura de pantalla 2023-10-13 a la(s) 12 47 42 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/abcc8fa8-1469-44b7-a203-a73cd1eaac46)
