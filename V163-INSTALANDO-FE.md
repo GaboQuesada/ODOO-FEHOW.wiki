@@ -4,6 +4,10 @@
 1. l10n_cr_country_codes               
 Modulo que contiene las provincias, cantones y distritos
 
+![Captura de pantalla 2023-10-13 a la(s) 10 04 53 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/48d12808-f2c5-4c0e-b418-382d20510fbb)
+
+
+
 2. l10n_cr_hacienda_info_query         
 Modulo que busca por medio del api de hacienda la información nombre y actividades en el modulo de contactos 
 
