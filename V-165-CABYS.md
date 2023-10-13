@@ -14,3 +14,9 @@ paso 2
 descargar catalogo 
 
 ![Captura de pantalla 2023-10-13 a la(s) 12 08 28 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/2de25ec7-79e0-4652-813b-53f8dbdb7a96)
+
+paso 3 
+
+importar catalogo 
+
+
