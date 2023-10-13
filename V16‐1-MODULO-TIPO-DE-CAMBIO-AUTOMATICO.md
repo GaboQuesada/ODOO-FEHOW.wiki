@@ -36,6 +36,12 @@ _esto es una acción automatizada que el sistema lo hará cada día _
 
 ![Captura de pantalla 2023-10-13 a la(s) 9 31 43 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/5c5ee830-7347-4f6e-918d-bfd00ec91783)
 
+# verificando la acción automatizada
+
+
+CON EL MODO DESARROLLADOR ACTIVADO 
+
+VAMOS A AJUSTES Y EN EL MENU TECNICO BUSCAMOS 
 
 
 
