@@ -5,7 +5,12 @@ instalar:  cr_electronic_invoice_cabys
 una vez instalado en facturación o contabilidad / configuracion vamos a catalogo cabys 
 
 paso 1
-![Captura de pantalla 2023-10-13 a la(s) 11 22 11 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/bfdeecca-6d3d-4951-8858-52b75d636ba3)
+![Captura de pantalla 2023-10-13 a la(s) 12 07 40 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/8958dc0c-e0e3-4c7c-ae0d-e266df5f51f2)
+
+
 
 paso 2 
 
+descargar catalogo 
+
+![Captura de pantalla 2023-10-13 a la(s) 12 08 28 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/2de25ec7-79e0-4652-813b-53f8dbdb7a96)
