@@ -38,6 +38,9 @@ los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 
 ![Captura de pantalla 2023-10-13 a la(s) 10 28 27 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/d43f91cc-4f81-4397-baee-5e343fce49c7)
 
+2. IR A LA CONFIGURACION Y PONER LOS IVA 13 COMO LOS PREDETERMINADOS
+
+![Captura de pantalla 2023-10-13 a la(s) 10 31 15 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/ed65e797-bcca-43fc-8184-9bddf522bca2)
 
 
 
