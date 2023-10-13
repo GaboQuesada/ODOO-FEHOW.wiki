@@ -16,7 +16,7 @@ los cambios en la interface se ven solo hasta instalar el modulo de FE
 3. l10n_cr_hacienda_info_query_pos     
 Modulo que busca por medio del api de hacienda la información nombre y actividades en el POS
 
-los cambios en la interface se ven solo hasta instalar el modulo de FE
+los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 
 
 
