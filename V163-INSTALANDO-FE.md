@@ -32,9 +32,9 @@ podemos ver como se nos habilitaron mas campos en la ficha de productos
 
 > este modulo instalar todo lo necesario para FE 
 > * impuestos
-> * tipo de unidades
-> * tip de codigos
-> * entre otros 
+> * tipo de unidades de medida
+> * metodos de pago
+
 
 ### IMPUESTOS
 
