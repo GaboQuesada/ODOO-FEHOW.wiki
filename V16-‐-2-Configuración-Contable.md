@@ -19,3 +19,7 @@ en comunidad se deben haber instalado los módulos **_para tener acceso al botó
 * Odoo 16 Budget Management 
 * Odoo 16 Full Accounting Kit
 * Dynamic Financial Reports
+
+
+![Captura de pantalla 2023-10-13 a la(s) 9 47 40 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/f4d5d91c-a770-4e26-9baa-476f43ecf7d4)
+
