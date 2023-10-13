@@ -21,6 +21,12 @@ en el menú de configuración monedas
 
 ![Captura de pantalla 2023-10-13 a la(s) 9 24 01 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/83aaaf96-5f86-41a3-bcaf-52779c449f6c)
 
+**PASO 3**
+
+habilitar la moneda USD
+![Captura de pantalla 2023-10-13 a la(s) 9 28 37 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/0f750a8a-aff3-486a-9d2e-e51f80b0e49a)
+
+
 
 
 
