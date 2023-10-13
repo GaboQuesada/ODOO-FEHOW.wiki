@@ -64,4 +64,11 @@ Aqui debemos configurarlo para que funcione con hacienda
 ![Captura de pantalla 2023-10-13 a la(s) 11 00 46 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/98f6e455-2e52-4aad-930f-554b02b38ff4)
 
 
+### UNIDADES DE MEDIDA
+
+se configuran desde la ficha de producto 
+
+deben coincidir con las de hacienda 
+
+![Captura de pantalla 2023-10-13 a la(s) 11 09 09 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/9b7b9fee-92a2-4732-a8d4-15c0c723b46e)
 
