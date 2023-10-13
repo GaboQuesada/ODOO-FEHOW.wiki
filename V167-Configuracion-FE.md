@@ -12,3 +12,13 @@ en la tab factura electronica
 
 
 ![Captura de pantalla 2023-10-13 a la(s) 12 47 42 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/abcc8fa8-1469-44b7-a203-a73cd1eaac46)
+
+
+# SECUENCIAS DE LAS FACTURAS ELECTRONICAS
+
+eso esta en ajustes/secuencias
+
+aqui se pone el numero de consecutivo 
+![image](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/b9e9dddb-a271-401f-947d-15170fda71d9)
+
+y en el diario el numero de sucursal y terminal 
