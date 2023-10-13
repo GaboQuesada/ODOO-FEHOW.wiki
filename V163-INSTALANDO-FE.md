@@ -28,6 +28,10 @@ podemos ver como se nos habilitaron mas campos en la ficha de productos
 
 ![Captura de pantalla 2023-10-13 a la(s) 10 37 32 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/01c64d7f-d963-4d50-be2d-bc2f6ab6b6ef)
 
+podemos ver como se nos habilitaron mas campos en la ficha de productos
+
+![Captura de pantalla 2023-10-13 a la(s) 11 02 37 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/be8c036d-cce8-4539-8e63-7d7bab6c7db5)
+
 
 
 > este modulo instalar todo lo necesario para FE 
