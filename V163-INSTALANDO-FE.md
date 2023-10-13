@@ -19,6 +19,13 @@ Modulo que busca por medio del api de hacienda la información nombre y activida
 los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 
 4. cr_electronic_invoice
+
+podemos ver como se nos habilitaron mas campos en la ficha de contactos 
+
+![Captura de pantalla 2023-10-13 a la(s) 10 32 59 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/bbff829b-e80e-4c87-a8e3-4b3ce6556655)
+
+
+
 > este modulo instalar todo lo necesario para FE 
 > * impuestos
 > * tipo de unidades
