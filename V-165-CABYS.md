@@ -19,4 +19,5 @@ paso 3
 
 importar catalogo 
 
+![Captura de pantalla 2023-10-13 a la(s) 12 09 30 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/fa3e16e8-ad52-4498-acc6-5f7d5e126dcb)
 
