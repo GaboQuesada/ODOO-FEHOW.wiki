@@ -25,4 +25,6 @@ y en el diario el numero de sucursal y terminal
 
 ![Captura de pantalla 2023-10-13 a la(s) 12 56 00 p  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/107720ea-df88-4611-8fae-af8f2ec30f31)
 
+# DIARIOS CONTABLES 
+
 
