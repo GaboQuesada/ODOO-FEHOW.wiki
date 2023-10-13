@@ -31,7 +31,12 @@ los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 ![Captura de pantalla 2023-10-13 a la(s) 10 19 33 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/0c3768e0-8985-445c-b3c1-bee72960d2ec)
 
 
- 
+ con los impuestos es importante ver varias cosas 
+
+1. AGREGARLE LA CUENTA A LOS IMPUESTOS 
+
+
+![Captura de pantalla 2023-10-13 a la(s) 10 28 27 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/d43f91cc-4f81-4397-baee-5e343fce49c7)
 
 
 
