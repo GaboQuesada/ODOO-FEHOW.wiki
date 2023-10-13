@@ -25,8 +25,10 @@ los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 > * tip de codigos
 > * entre otros 
 
+### IMPUESTOS
 
 
+![Captura de pantalla 2023-10-13 a la(s) 10 19 33 a  m](https://github.com/GaboQuesada/ODOO-FEHOW/assets/18124828/0c3768e0-8985-445c-b3c1-bee72960d2ec)
 
 
  
