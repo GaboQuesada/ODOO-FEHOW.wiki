@@ -18,7 +18,18 @@ Modulo que busca por medio del api de hacienda la información nombre y activida
 
 los cambios en la interface se ven solo hasta instalar el modulo de FE POS
 
+4. cr_electronic_invoice
+> este modulo instalar todo lo necesario para FE 
+> * impuestos
+> * tipo de unidades
+> * tip de codigos
+> * entre otros 
 
+
+
+
+
+ 
 
 
 
