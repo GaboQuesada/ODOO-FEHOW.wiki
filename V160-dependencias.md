@@ -1,0 +1,14 @@
+SE DEBEN INSTALAR TANTO EN COMMUNITY COMO EN ENTERPRISE
+
+1. pip install  openpyxl
+2. pip install xmlsig
+3. pip install phonenumbers
+
+
+ADICIONAL EN ENTERPRISE 
+
+
+4. pip install jsonschema
+_SE DEBE DE INSTALAR MAS DE UNA VEZ PARA QUE FUNCIONE Y NO DE ERROR A LA HORA DE INSTALAR EL MODULO DE FE _ 
+
+
